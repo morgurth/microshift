@@ -15,8 +15,14 @@ metadata:
 spec:
   template:
     spec:
+      containers:
+      - name: router
+        env:
+        - name: ROUTER_CURVES
+          value: "X25519MLKEM768:X25519:secp256r1:secp384r1"
       volumes:
       - name: default-certificate
         secret:
           defaultMode: 420
           secretName: openshift-wildcard-certificate
+
