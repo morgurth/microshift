@@ -11,3 +11,4 @@ resources:
 - foundryvtt.yaml
 - windrose.yaml
 - ollama.yaml
+- router-pqc-app.yaml
